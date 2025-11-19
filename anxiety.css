@@ -1,0 +1,54 @@
+
+.title{
+    color: white;
+    margin-top: -8px;
+    text-align: center;
+    font-weight: normal;
+  }
+ 
+ h1{
+    text-align: center;
+    margin-top: 100px;
+ }
+ .box {
+   width: 200px;
+   height: 200px;
+   background-color: rgb(255, 255, 255);
+   border: black;
+   border-radius: 10px;
+   box-sizing: border-box;
+   text-align: center;
+   margin-top: 10px;
+   font-size: 20px;
+   font-weight: bold;
+   border-style: solid;
+   float: left;
+ }
+
+ 
+ .grey {
+    background: #3a3a3a;
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 5px 5px 10px  rgba(0, 0, 0, 0.5);
+}
+
+
+.light {
+    background: #dadada;
+    color: black;
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 5px 5px 10px  rgba(0, 0, 0, 0.5);
+    
+}
+
+
+
+.white {
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 40px;
+
+}
